@@ -1,37 +1,107 @@
-# MindLift Android - Login real local
+# MindLift App V3
 
-Proyecto Android para abrir directamente en Android Studio.
+Aplicación Android desarrollada para la plataforma MindLift, orientada a pacientes en rehabilitación, movilidad reducida y adultos mayores.
 
-## Requisitos para probar login real
+## Descripción
 
-1. Backend local Spring Boot corriendo:
+MindLift permite registrar pacientes y profesionales, iniciar sesión mediante autenticación real conectada al backend Spring Boot y almacenar información clínica en MySQL.
 
-```bash
-cd C:\Users\damia\Desktop\mindlift-api
-mvn spring-boot:run
-```
+## Tecnologías utilizadas
 
-2. MySQL local con la base `mindlift_app_db`.
+* Kotlin
+* Android Studio
+* Jetpack Compose
+* Retrofit
+* Room Database
+* Navigation Compose
+* Material Design
 
-3. Usuarios demo en MySQL:
+## Arquitectura
 
-- profesional@test.cl / 1234
-- paciente@test.cl / 1234
+Android
+↓
+Retrofit
+↓
+API REST Spring Boot
+↓
+MySQL
 
-## URL backend para emulador
+## Funcionalidades implementadas
 
-La app usa:
+### Autenticación
 
-```txt
-http://10.0.2.2:8080/
-```
+* Inicio de sesión conectado al backend
+* Validación de credenciales reales
+* Manejo de roles
+* Persistencia de sesión
 
-Eso conecta el emulador Android con el localhost del computador.
+### Pacientes
 
-## Funciones conectadas al backend
+* Registro de pacientes
+* Envío de datos al backend
+* Persistencia en MySQL
 
-- Login real: `POST /api/auth/login`
-- Registro paciente: `POST /api/pacientes`
-- Registro profesional: `POST /api/profesionales`
+### Profesionales
 
-El registro intenta crear también un usuario demo con contraseña `1234` usando `/api/usuarios`. Si ese endpoint no está disponible, el registro principal no se bloquea.
+* Registro de profesionales
+* Envío de datos al backend
+* Persistencia en MySQL
+
+### Persistencia local
+
+* Room Database
+* SharedPreferences para sesión
+
+## Pantallas principales
+
+* Login
+* Registro de Pacientes
+* Registro de Profesionales
+* Panel Profesional
+* Perfil de Usuario
+
+## Integración con API
+
+Endpoints consumidos:
+
+POST /api/auth/login
+
+POST /api/pacientes
+GET /api/pacientes
+
+POST /api/profesionales
+GET /api/profesionales
+
+## Evidencias de funcionamiento
+
+### Android
+
+* Login exitoso
+* Registro de pacientes
+* Registro de profesionales
+* Persistencia de sesión
+* Integración con backend
+
+### Backend
+
+* Comunicación exitosa con API REST
+* Almacenamiento en MySQL
+* Creación automática de usuarios
+
+## Instalación
+
+1. Clonar repositorio.
+2. Abrir en Android Studio.
+3. Ejecutar Gradle Sync.
+4. Configurar backend en ejecución.
+5. Ejecutar aplicación en emulador o dispositivo físico.
+
+## Requisitos
+
+* Android Studio
+* JDK 21
+* Backend MindLift en ejecución
+* MySQL 8
+
+
+
