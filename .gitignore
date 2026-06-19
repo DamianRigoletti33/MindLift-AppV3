@@ -1,0 +1,18 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Kotlin / generated
+.kotlin/
+
+# Local environment
+local.properties
+
+# Captures and logs
+captures/
+*.log
