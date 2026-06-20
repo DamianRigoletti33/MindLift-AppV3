@@ -6,6 +6,9 @@ Aplicación Android desarrollada para la plataforma MindLift, orientada a pacien
 
 MindLift permite registrar pacientes y profesionales, iniciar sesión mediante autenticación real conectada al backend Spring Boot y almacenar información clínica en MySQL.
 
+## Uso de retrofit 
+* Retrofit se utilizó para conectar la aplicación Android con la API REST desarrollada en Spring Boot. Permitió realizar solicitudes HTTP de forma estructurada, enviar y recibir datos JSON y mantener separada la lógica móvil de la lógica del servidor. Aunque el proyecto se ejecutó localmente, la misma implementación puede utilizarse posteriormente con servidores en la nube sin cambios significativos en el código de la aplicación.
+
 ## Tecnologías utilizadas
 
 * Kotlin
