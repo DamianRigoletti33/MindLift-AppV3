@@ -107,4 +107,11 @@ GET /api/profesionales
 * MySQL 8
 
 
+## EVIDENCIAS Y DOCUMENTACIÓN
+[PRUEBAS POSTMAN BACKEND ANDROID APP MINDLIFT.docx](https://github.com/user-attachments/files/29209980/PRUEBAS.POSTMAN.BACKEND.ANDROID.APP.MINDLIFT.docx)
+[EVIDENCIAS PRINCIPAL FUNCIONAMIENTO DE APP.docx](https://github.com/user-attachments/files/29209978/EVIDENCIAS.PRINCIPAL.FUNCIONAMIENTO.DE.APP.docx)
+[PRUEBAS POSTMAN MINDLIFT.docx](https://github.com/user-attachments/files/29209973/PRUEBAS.POSTMAN.MINDLIFT.docx)
+[Carta_Gantt_MindLift.xlsx](https://github.com/user-attachments/files/29209969/Carta_Gantt_MindLift.xlsx)
+
+
 
